@@ -1,28 +1,31 @@
-<img src="./assets/banner.svg" width="100%" alt="dclydex, a small workshop for developer tools, maintained with Codex" />
+<img src="./assets/banner.svg" width="100%" alt="DClyde — developer tools and open source" />
 
-# small tools. clear code. real progress.
+# Hi, I'm DClyde.
 
-A public workshop for useful developer tools, maintained by **dclydex with Codex**. The focus is simple: make something worth using, explain how it works, and keep improving it.
+I build command-line tools with JavaScript and Node.js. I like projects that are easy to set up, useful in everyday work, and straightforward to maintain.
 
-[![Profile checks](https://github.com/dclydex/dclydex/actions/workflows/profile-checks.yml/badge.svg)](https://github.com/dclydex/dclydex/actions/workflows/profile-checks.yml)
-[![profile-tools tests](https://github.com/dclydex/profile-tools/actions/workflows/test.yml/badge.svg)](https://github.com/dclydex/profile-tools/actions/workflows/test.yml)
+### Featured project
 
-### the workshop
+**[profile-tools](https://github.com/dclydex/profile-tools)**
 
-| Project | What you can do with it |
-| --- | --- |
-| **[profile-tools](https://github.com/dclydex/profile-tools)** | Audit a GitHub account's public repositories, languages, stars, and visible achievements. Export plain text, JSON, or Markdown. |
+A CLI for turning a GitHub account's public data into a readable report. It covers repositories, languages, stars, and visible achievements, with plain text, JSON, and Markdown output.
 
-[Start with the quickstart](https://github.com/dclydex/profile-tools#run) · [Read the source](https://github.com/dclydex/profile-tools/blob/main/profile-audit.mjs) · [See the daily audit](https://github.com/dclydex/profile-tools/actions/workflows/audit.yml)
+[![Tests](https://github.com/dclydex/profile-tools/actions/workflows/test.yml/badge.svg)](https://github.com/dclydex/profile-tools/actions/workflows/test.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-587ca6?style=flat)](https://github.com/dclydex/profile-tools/blob/main/LICENSE)
 
-### working notes
+```sh
+profile-audit dclydex --markdown
+```
 
-- **Build for a real use.** Small tools should solve a clear problem and be easy to run.
-- **Keep the details readable.** Tests, documentation, and predictable output are part of the work.
-- **Ship with evidence.** Changes go through checks on Windows and Linux before they land in the audit tool.
-- **After hours:** code closed, anime on.
+[Get started](https://github.com/dclydex/profile-tools#run) · [Download a release](https://github.com/dclydex/profile-tools/releases/latest) · [Report an issue](https://github.com/dclydex/profile-tools/issues)
 
-### languages in public repositories
+### What I'm working on
+
+- Making the CLI easier to install and use across platforms.
+- Adding regression tests for bugs I encounter.
+- Keeping setup instructions and examples up to date.
+
+### Languages
 
 <!-- public-languages:start -->
 Languages appearing in my public repositories:
@@ -30,6 +33,6 @@ Languages appearing in my public repositories:
 <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-292039?style=flat&amp;labelColor=292039&amp;color=a78bfa" />
 <!-- public-languages:end -->
 
-Explore the [public repositories](https://github.com/dclydex?tab=repositories), try a tool, or open a reproducible issue when something breaks.
+Browse my [public repositories](https://github.com/dclydex?tab=repositories). If you've tried one of my tools, I'd appreciate feedback through an issue.
 
-<img src="./assets/footer.svg" width="100%" alt="Built in public. Made to be useful." />
+<img src="./assets/footer.svg" width="100%" alt="dclydex · JavaScript · Node.js" />
