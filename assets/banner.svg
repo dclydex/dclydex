@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">Build. Learn. Repeat.</title>
+<desc id="desc">Violet typography over a dark night sky with an orbital moon.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#10101d"/><stop offset="1" stop-color="#201537"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#9465dc" stop-opacity=".28"/><stop offset="1" stop-color="#9465dc" stop-opacity="0"/></radialGradient>
+<linearGradient id="moon" x2="1" y2="1"><stop stop-color="#e2d7ff"/><stop offset="1" stop-color="#9060d2"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#c8b6f0" stroke-opacity=".045"/></pattern>
+</defs>
+<rect width="1200" height="340" rx="20" fill="url(#bg)"/>
+<rect width="1200" height="340" rx="20" fill="url(#grid)"/>
+<ellipse cx="970" cy="150" rx="300" ry="240" fill="url(#glow)"/>
+<g fill="#b9a0e7"><circle cx="772" cy="65" r="2"/><circle cx="1112" cy="83" r="2"/><circle cx="1063" cy="275" r="1.5"/><circle cx="800" cy="281" r="1.5"/><circle cx="692" cy="216" r="1.4"/><circle cx="1151" cy="203" r="1.5"/></g>
+<g transform="translate(957 155)">
+<ellipse rx="137" ry="57" fill="none" stroke="#9b7bca" stroke-opacity=".28" transform="rotate(-28)"/>
+<circle r="72" fill="url(#moon)"/><circle cx="24" cy="-22" r="72" fill="#201633"/>
+<ellipse rx="137" ry="57" fill="none" stroke="#c8adf3" stroke-opacity=".45" transform="rotate(-28)"/>
+<circle cx="-122" cy="62" r="4" fill="#e3d4ff"/>
+</g>
+<rect x="65" y="62" width="28" height="3" rx="1.5" fill="#b49ae4"/>
+<text x="65" y="99" fill="#b59acb" font-family="Segoe UI,Arial,sans-serif" font-size="13" letter-spacing="4">A LITTLE CODE. A LOT OF CURIOSITY.</text>
+<text x="61" y="166" fill="#f5f0ff" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-size="56" letter-spacing="-2">build. learn.</text>
+<text x="61" y="229" fill="#b69be8" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-size="56" letter-spacing="-2">repeat.</text>
+<text x="65" y="282" fill="#8e839f" font-family="Segoe UI,Arial,sans-serif" font-size="15" letter-spacing="1">small ideas → working software</text>
+<path d="M65 309H1135" stroke="#b49ae4" stroke-opacity=".16"/>
+</svg>

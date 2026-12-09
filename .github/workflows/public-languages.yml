@@ -1,0 +1,37 @@
+name: Refresh public languages
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 1 * * 1'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: public-language-summary
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile
+        uses: actions/checkout@v4
+      - name: Refresh summary from public repositories
+        env:
+          PROFILE_USERNAME: ${{ github.repository_owner }}
+        run: node scripts/update-public-languages.mjs
+      - name: Validate profile
+        run: node scripts/check-profile.mjs
+      - name: Commit only actual changes
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "Public language summary is unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "docs: refresh public language summary"
+          git push
