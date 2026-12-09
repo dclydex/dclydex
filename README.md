@@ -8,13 +8,14 @@ I build command-line tools with JavaScript and Node.js. I like projects that are
 
 **[profile-tools](https://github.com/dclydex/profile-tools)**
 
-A CLI for turning a GitHub account's public data into a readable report. It covers repositories, languages, stars, and visible achievements, with plain text, JSON, and Markdown output.
+A CLI for turning a GitHub account's public data into a readable report. It covers repositories, languages, stars, and visible achievements, with plain text, JSON, and Markdown output. Compare saved reports offline to see what's changed.
 
 [![Tests](https://github.com/dclydex/profile-tools/actions/workflows/test.yml/badge.svg)](https://github.com/dclydex/profile-tools/actions/workflows/test.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-587ca6?style=flat)](https://github.com/dclydex/profile-tools/blob/main/LICENSE)
 
 ```sh
 profile-audit dclydex --markdown
+profile-audit --compare before.json after.json
 ```
 
 [Get started](https://github.com/dclydex/profile-tools#run) · [Download a release](https://github.com/dclydex/profile-tools/releases/latest) · [Report an issue](https://github.com/dclydex/profile-tools/issues)
