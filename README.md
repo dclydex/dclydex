@@ -23,10 +23,20 @@ I like turning ideas into things I can actually use. This is where I share exper
 ### on my workbench
 
 <!-- public-languages:start -->
-New experiments, one commit at a time.
+Languages appearing in my public repositories:
+
+<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-292039?style=flat&amp;labelColor=292039&amp;color=a78bfa" />
 <!-- public-languages:end -->
 
 You can explore my public work in the [repositories tab](https://github.com/dclydex?tab=repositories).
+
+### featured project
+
+**[profile-tools](https://github.com/dclydex/profile-tools)** — a small Node.js CLI for checking a GitHub account's public repositories, languages, stars, and visible achievements. Export plain text, JSON, or Markdown, with a daily report available in Actions.
+
+[![profile-tools tests](https://github.com/dclydex/profile-tools/actions/workflows/test.yml/badge.svg)](https://github.com/dclydex/profile-tools/actions/workflows/test.yml)
+
+[Read the quickstart](https://github.com/dclydex/profile-tools#run) · [View the daily audit](https://github.com/dclydex/profile-tools/actions/workflows/audit.yml)
 
 <br />
 
