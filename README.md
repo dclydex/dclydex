@@ -4,7 +4,7 @@
 
 I build command-line tools with JavaScript and Node.js. I like projects that are easy to set up, useful in everyday work, and straightforward to maintain.
 
-### Featured project
+### Featured projects
 
 **[profile-tools](https://github.com/dclydex/profile-tools)**
 
@@ -19,6 +19,19 @@ profile-audit --compare before.json after.json
 ```
 
 [Get started](https://github.com/dclydex/profile-tools#run) · [Download a release](https://github.com/dclydex/profile-tools/releases/latest) · [Report an issue](https://github.com/dclydex/profile-tools/issues)
+
+**[termbench](https://github.com/dclydex/termbench)**
+
+A dependency-free terminal capability report with a visual ASCII check for colors, Unicode, box drawing, blocks and braille.
+
+[![Tests](https://github.com/dclydex/termbench/actions/workflows/test.yml/badge.svg)](https://github.com/dclydex/termbench/actions/workflows/test.yml)
+[![Release](https://img.shields.io/github/v/release/dclydex/termbench?style=flat)](https://github.com/dclydex/termbench/releases/latest)
+
+```sh
+termbench --demo
+```
+
+[Try it](https://github.com/dclydex/termbench#install) · [Download a release](https://github.com/dclydex/termbench/releases/latest) · [Report an issue](https://github.com/dclydex/termbench/issues)
 
 ### What I'm working on
 
