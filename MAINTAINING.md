@@ -8,7 +8,7 @@ Use Node.js 20 or newer. No package installation or credentials are needed for t
 
 ```sh
 node scripts/check-profile.mjs
-node --test tests/public-languages.test.mjs
+node --test tests/*.test.mjs
 ```
 
 The checks also run on pushes and pull requests. Keep changes focused and wait for the checks to pass before merging.

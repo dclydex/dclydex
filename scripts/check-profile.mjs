@@ -1,13 +1,13 @@
 import { readFile, access } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { replaceLanguages } from './update-public-languages.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const readme = await readFile(path.join(root, 'README.md'), 'utf8');
 if (/\{\{[A-Z_]+\}\}/.test(readme)) throw new Error('Unresolved template value in README.');
-for (const marker of ['<!-- public-languages:start -->', '<!-- public-languages:end -->']) {
-  if (readme.split(marker).length !== 2) throw new Error('Expected exactly one ' + marker);
-}
+// Run the updater's marker validation without writing its generated output.
+replaceLanguages(readme, []);
 const targets = [
   ...[...readme.matchAll(/\]\(([^\s)]+)\)/g)].map(match => match[1]),
   ...[...readme.matchAll(/\bsrc="([^"]+)"/g)].map(match => match[1]),
